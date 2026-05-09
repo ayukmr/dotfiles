@@ -8,27 +8,30 @@
 
 lua <<EOF
 -- treesitter module
-local treesitter = require "nvim-treesitter.configs"
+local treesitter = require "nvim-treesitter.config"
 
 -- setup treesitter
 treesitter.setup {
   ensure_installed = "all",
-
   highlight = {
     enable = true,
+    max_file_lines = 10000,
   },
-
   indent = {
     enable = true,
   },
-
-  -- matchup support
   matchup = {
     enable = true,
     disable_virtual_text = true,
   },
 }
 EOF
+
+" start treesitter
+augroup treesitter
+  au!
+  au FileType * lua pcall(vim.treesitter.start)
+augroup END
 
 " ==============
 " === TreeSJ ===

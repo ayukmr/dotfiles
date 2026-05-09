@@ -45,10 +45,7 @@ local symbols = {
 -- setup blink
 blink_cmp.setup {
   appearance = {
-    -- cmp highlights
     use_nvim_cmp_as_default = true,
-
-    -- icons for kinds
     kind_icons = symbols,
   },
 
@@ -66,33 +63,24 @@ blink_cmp.setup {
   completion = {
     list = {
       selection = {
-        -- require manual selection
         preselect = false,
-
-        -- show inline completion
         auto_insert = true,
       },
     },
 
     documentation = {
-      -- show automatically
       auto_show = true,
       auto_show_delay_ms = 0,
     },
 
     menu = {
-      -- remove minimum width
       min_width = 1,
-
       draw = {
-        -- items format
         columns = {
           { "label", "kind_icon", gap = 1 },
         },
-
         components = {
           label = {
-            -- reduce max width
             width = { fill = true, max = 35 },
           },
         },
@@ -100,7 +88,6 @@ blink_cmp.setup {
     },
   },
 
-  -- completion keybinds
   keymap = {
     ["<CR>"] = { "accept", "fallback" },
 
@@ -130,7 +117,6 @@ dressing.setup {
       winblend = 0,
     },
   },
-
   select = {
     backend = "builtin",
     builtin = {
@@ -142,8 +128,6 @@ dressing.setup {
 
       win_options = {
         winblend = 0,
-
-        -- cursor line
         winhighlight = "CursorLine:DressingCursorLine",
       },
     },
@@ -197,12 +181,6 @@ EOF
 " ==================
 " === Neovim LSP ===
 " ==================
-
-" signs for diagnostics
-sign define DiagnosticSignError text=>> texthl=DiagnosticSignError
-sign define DiagnosticSignWarn  text=-- texthl=DiagnosticSignWarn
-sign define DiagnosticSignInfo  text=-- texthl=DiagnosticSignInfo
-sign define DiagnosticSignHint  text=-- texthl=DiagnosticSignHint
 
 " leader keybinds
 nnoremap <silent> <Leader>lf :lua vim.lsp.buf.format()<CR>
@@ -283,10 +261,16 @@ end
 
 -- diagnostics config
 vim.diagnostic.config {
-  signs = true,
   underline = true,
   virtual_text = false,
-
+  signs = {
+    text = {
+      [vim.diagnostic.severity.ERROR] = '>>',
+      [vim.diagnostic.severity.WARN] = '--',
+      [vim.diagnostic.severity.INFO] = '--',
+      [vim.diagnostic.severity.HINT] = '--',
+    },
+  },
   float = {
     scope = "cursor",
     source = "always",
