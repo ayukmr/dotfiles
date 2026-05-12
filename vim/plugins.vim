@@ -122,6 +122,13 @@ nnoremap <silent> + :Files ~<CR>
 nnoremap <silent> <Leader>- :RG<CR>
 nnoremap <silent> <Leader>_ <C-w>v:RG<CR>
 
+" hide statusline
+augroup fzf_statusline
+  au!
+  au User FzfStatusLine :
+augroup END
+
+
 " =================
 " === GitGutter ===
 " =================
