@@ -4,7 +4,7 @@
 
 config:
   dirs:
-    - ~/Library/Preferences/glow
+    - ~/.config/glow
 
   link:
-    - ~/Library/Preferences/glow: glow.yml
+    - ~/.config/glow: glow.yml

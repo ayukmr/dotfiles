@@ -27,7 +27,7 @@
 	file-renamed-label  = →
 
 	# files style
-	file-style            = blue bold
+	file-style = blue bold
 	file-decoration-style = blue ul
 
 	# headings style
@@ -36,12 +36,12 @@
 	hunk-header-decoration-style = box
 
 	# line numbers style
-	line-numbers-zero-style  = white
-	line-numbers-plus-style  = green bold
+	line-numbers-zero-style = white
+	line-numbers-plus-style = green bold
 	line-numbers-minus-style = red bold
 
 	# changes style
-	plus-style       = syntax "#31392b"
-	minus-style      = syntax "#382b2c"
-	plus-emph-style  = black green
+	plus-style = syntax "#31392b"
+	minus-style = syntax "#382b2c"
+	plus-emph-style = black green
 	minus-emph-style = black red

@@ -2,6 +2,10 @@
 /* === Firefox Styles === */
 /* ====================== */
 
+#browser {
+  background: #1a1a1a !important;
+}
+
 /* =============== */
 /* === Toolbar === */
 /* =============== */
@@ -29,17 +33,20 @@
 
 /* browser sidebar */
 #sidebar-box {
-  width: 300px !important;
+  width: 325px !important;
   padding: 1px 0 1px 4px;
 
-  z-index: 1000;
+  border: none !important;
+  border-radius: 0 !important;
+
+  z-index: 1000 !important;
   background: #282828 !important;
 
   transition: margin 0.15s ease-out;
 }
 
 /* hide sidebar header */
-#sidebar-header {
+#sidebar-header, #sidebar-panel-header {
   display: none;
 }
 
@@ -51,7 +58,7 @@
 /* sidebar closing animation */
 #sidebar-box[hidden] {
   display: flex !important;
-  margin-left: -300px !important;
+  margin-left: -325px !important;
 }
 
 /* hide toolbar buttons when closed */

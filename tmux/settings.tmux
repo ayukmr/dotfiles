@@ -21,7 +21,7 @@ set -g pane-active-border-style 'fg=#88b369'
 set -g automatic-rename on
 set -g renumber-windows on
 
-# agressive resizing of windows
+# aggressive resizing of windows
 set -g aggressive-resize on
 
 # display messages for 4 secs
@@ -43,3 +43,6 @@ set -g pane-base-index 1
 
 # scrollback size
 set -g history-limit 32768
+
+# disable mouse support
+set -g mouse off

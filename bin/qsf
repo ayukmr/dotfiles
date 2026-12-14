@@ -1,0 +1,17 @@
+#!/usr/bin/env zsh
+
+# ============================
+# === Quasi Session Picker ===
+# ============================
+
+dir=~/.local/state/quasi
+list="rg -liF -g '*.json' -- {q} $dir | sed 's|.*/||; s|\.json\$||'"
+
+name="$(
+  fzf --disabled \
+    --bind "start:reload:$list" \
+    --bind "change:reload:$list || true" \
+    --preview "jq -rC '.messages[].content[].text' $dir/{}.json"
+)"
+
+[[ -n "$name" ]] && qsi "$name"

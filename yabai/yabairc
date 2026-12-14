@@ -13,15 +13,28 @@ yabai -m config layout bsp
 # move mouse to focus
 yabai -m config mouse_follows_focus on
 
-# hide window shadow
-yabai -m config window_shadow off
-
 # window padding
 yabai -m config     \
-  top_padding    15 \
-  bottom_padding 15 \
-  left_padding   15 \
-  right_padding  15 \
+  top_padding    10 \
+  bottom_padding 10 \
+  left_padding   10 \
+  right_padding  10 \
   window_gap     10
 
-source ~/.cfg/colemak/yabai/colemak.zsh
+# fusion fixes
+yabai -m rule --add app='^Fusion$' focus_follows_mouse=off
+yabai -m rule --add app='^Fusion$' mouse_follows_focus=off
+yabai -m rule --add app='^Autodesk Fusion$' focus_follows_mouse=off
+yabai -m rule --add app='^Autodesk Fusion$' mouse_follows_focus=off
+yabai -m rule --add app='^Autodesk Fusion$' manage=off
+yabai -m rule --add app='^Autodesk Fusion 360$' manage=off
+yabai -m rule --add app='^Fusion$' manage=off
+yabai -m rule --add app='^Fusion$' subrole='^AXDialog$' manage=off
+yabai -m rule --add app='^Fusion$' subrole='^AXDialog$' mouse_follows_focus=off
+yabai -m rule --add app='^Fusion$' subrole='^AXDialog$' focus_follows_mouse=off
+yabai -m rule --add app='^Autodesk Fusion$' manage=off mouse_follows_focus=off focus_follows_mouse=off
+yabai -m rule --add app='^Fusion$' manage=off mouse_follows_focus=off focus_follows_mouse=off
+yabai -m rule --add app='^Autodesk Fusion$' role='^AXUnknown$' manage=off focus_follows_mouse=off
+yabai -m rule --add app='^Autodesk Fusion$' subrole='^AXFloatingWindow$' manage=off focus_follows_mouse=off
+yabai -m rule --add app='^Autodesk Fusion$' subrole='^AXUnknown$' manage=off focus_follows_mouse=off
+yabai -m rule --add app='^Autodesk Fusion$' role='^AXPopover$' manage=off focus_follows_mouse=off

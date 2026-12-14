@@ -46,13 +46,16 @@ Plug 'tpope/vim-commentary', { 'as': 'commentary' }
 " [conjoin] remove join separators
 Plug 'flwyd/vim-conjoin', { 'as': 'conjoin' }
 
+" [dart] better dart support
+Plug 'dart-lang/dart-vim-plugin', { 'as': 'dart' }
+
 " [devicons] icons for filetypes
 Plug 'ryanoasis/vim-devicons', { 'as': 'devicons' }
 
 " [dirvish] directory viewer
 Plug 'justinmk/vim-dirvish', { 'as': 'dirvish' }
 
-" [dressing] better ui interfaces
+" [dressing] better interfaces
 Plug 'stevearc/dressing.nvim', Nvim({ 'as': 'dressing' })
 
 " [editorconfig] editorconfig support
@@ -101,7 +104,7 @@ Plug 'tommcdo/vim-lion', { 'as': 'lion' }
 Plug 'neovim/nvim-lspconfig', Nvim({ 'as': 'lspconfig' })
 
 " [lspfuzzy] fzf for lsp
-Plug 'ojroques/nvim-lspfuzzy', { 'as': 'lspfuzzy' }
+Plug 'ojroques/nvim-lspfuzzy', Nvim({ 'as': 'lspfuzzy' })
 
 " [markdown] markdown support
 Plug 'preservim/vim-markdown', { 'as': 'markdown' }
@@ -138,15 +141,6 @@ Plug 'tpope/vim-repeat', { 'as': 'repeat' }
 
 " [rooter] project root based on files
 Plug 'airblade/vim-rooter', { 'as': 'rooter' }
-
-" [rsi] readline keybinds
-Plug 'tpope/vim-rsi', { 'as': 'rsi' }
-
-" [sexp] s-expression motions
-Plug 'guns/vim-sexp', { 'as': 'sexp', 'for': 'clojure' }
-
-" [sexp-mappings] better sexp mappings
-Plug 'tpope/vim-sexp-mappings-for-regular-people', { 'as': 'sexp-mappings', 'for': 'clojure' }
 
 " [splitjoin] split and join lines
 Plug 'andrewradev/splitjoin.vim', Vim({ 'as': 'splitjoin' })

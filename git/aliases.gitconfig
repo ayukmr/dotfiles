@@ -16,6 +16,7 @@
 	cl = clone
 	br = branch
 	st = status
+	sw = switch
 	ap = add -p
 	hm = heatmap
 	pf = push -f

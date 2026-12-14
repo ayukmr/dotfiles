@@ -16,3 +16,6 @@ function fish_title
         echo (prompt_pwd) — (basename $SHELL) ◂ $command
     end
 end
+
+# quasi completion
+complete -c qsi -f -n '__fish_is_first_arg' -a "(path basename ~/.local/state/quasi/*.json | string replace -r '\.json\$' '')"

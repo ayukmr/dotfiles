@@ -7,21 +7,28 @@ import stylistic from '@stylistic/eslint-plugin';
 import globals from 'globals';
 
 export default [
-  // extend recommended config
-  js.configs.recommended,
-
   {
+    // all files
+    files: ['**/*.{js,jsx}'],
+
+    // extend recommended config
+    ...js.configs.recommended,
+
     plugins: {
       // stylistic rules
       '@stylistic': stylistic
     },
 
     languageOptions: {
-      // global variables
       globals: {
         ...globals.node,
-        ...globals.browser,
+        ...globals.browser
       },
+      parserOptions: {
+        ecmaFeatures: {
+          jsx: true
+        }
+      }
     },
 
     rules: {
@@ -37,9 +44,6 @@ export default [
       // ===================
       // === Punctuation ===
       // ===================
-
-      // curly braces
-      curly: 'warn',
 
       // semicolons
       '@stylistic/semi': 'warn',

@@ -16,3 +16,6 @@
 
 # show line numbers
 --number
+
+# arduino syntax
+--map-syntax "*.ino:C++"

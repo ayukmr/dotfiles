@@ -35,3 +35,4 @@ bind O fillcmdline tabopen
 
 " ignore mode
 blacklistadd tldraw.com
+blacklistadd nytimes.com/crosswords

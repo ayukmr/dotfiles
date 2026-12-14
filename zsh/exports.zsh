@@ -27,7 +27,7 @@ export FZF_DEFAULT_OPTS="
   --reverse
   --no-scrollbar
 
-  --prompt   '$(print -P '%B%b')❱ '
+  --prompt   '$(print -P '%B%b')⟩ '
   --pointer  '>'
   --marker   '+'
   --ellipsis '…'

@@ -97,3 +97,6 @@ alias nv nvim
 # httpie aliases
 alias hps https
 alias hpx http
+
+# quasi aliases
+alias qs 'qsi -i'

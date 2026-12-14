@@ -4,7 +4,7 @@
 
 [alias]
 # installation aliases
-i  = "install"
+i = "install"
 ui = "uninstall"
 
 # project aliases
@@ -19,3 +19,8 @@ nl = "new --lib"
 cl = "clippy"
 rr = "run --release"
 br = "build --release"
+
+# profiling setup
+[profile.profiling]
+inherits = "release"
+debug = true

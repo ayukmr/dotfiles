@@ -65,6 +65,7 @@ packages:
 
       # data tools
       - jq
+      - fd
       - wget
       - direnv
       - httpie

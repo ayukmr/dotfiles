@@ -8,8 +8,8 @@ family = "Iosevka"
 
 # styling
 spacing = "term"
-serifs  = "sans"
-noCvSs  = true
+serifs = "sans"
+noCvSs = true
 
 # glyph names
 exportGlyphNames = false
@@ -32,18 +32,18 @@ l = "serifed"
 t = "flat-hook"
 
 # symbols
-zero       = "reverse-slashed-split"
-paren      = "normal"
-percent    = "rings-continuous-slash"
+zero = "reverse-slashed-split"
+paren = "normal"
+percent = "rings-continuous-slash"
 underscore = "above-baseline"
 
 # ligatures
-lig-plus-chain       = "with-notch"
+lig-plus-chain = "with-notch"
 lig-double-arrow-bar = "with-notch"
 lig-single-arrow-bar = "with-notch"
 
 [buildPlans.Iosevka.widths.Normal]
 # base font
-css   = "normal"
-shape = 500
-menu  = 5
+css = "normal"
+shape = 456
+menu = 5

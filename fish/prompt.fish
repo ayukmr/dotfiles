@@ -20,7 +20,7 @@ function fish_prompt
         set jobs_indicator '*'
     end
 
-    string join '' -- (set_color --bold) (set_color blue) (prompt_pwd) (set_color normal) ' ' (set_color magenta) $jobs_indicator $status_color '❱' (set_color normal) ' '
+    string join '' -- (set_color --bold) (set_color blue) (prompt_pwd) (set_color normal) ' ' (set_color magenta) $jobs_indicator $status_color '⟩' (set_color normal) ' '
 end
 
 # git info shown

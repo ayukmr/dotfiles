@@ -27,7 +27,7 @@ set -x FZF_DEFAULT_OPTS "
   --reverse
   --no-scrollbar
 
-  --prompt   '$(set_color --bold)$(set_color normal)❱ '
+  --prompt   '$(set_color --bold)$(set_color normal)⟩ '
   --pointer  '>'
   --marker   '+'
   --ellipsis '…'

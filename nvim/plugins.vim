@@ -27,6 +27,9 @@ treesitter.setup {
 }
 EOF
 
+" treesitter indent
+set indentexpr=nvim_treesitter#indent()
+
 " start treesitter
 augroup treesitter
   au!
