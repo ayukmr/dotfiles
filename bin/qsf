@@ -11,7 +11,7 @@ name="$(
   fzf --disabled \
     --bind "start:reload:$list" \
     --bind "change:reload:$list || true" \
-    --preview "jq -rC '.messages[].content[].text' $dir/{}.json"
+    --preview "jq -rC '[.messages[].content[].text | select(. != null)] | join(\"\n***\n\")' $dir/{}.json | glow -s auto"
 )"
 
 [[ -n "$name" ]] && qsi "$name"
